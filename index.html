@@ -62,10 +62,28 @@ nav a:not(.cart){display:none}
 #step{left:6vw;right:6vw;width:auto;top:auto;bottom:5vh;transform:none;text-align:center}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}.dot{display:none}}
+
+/* Luxury background layers */
+#lux{position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27180%27%20height%3D%27180%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.85%27%20numOctaves%3D%273%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20type%3D%27saturate%27%20values%3D%270%27/%3E%3C/filter%3E%3Crect%20width%3D%27180%27%20height%3D%27180%27%20filter%3D%27url%28%23n%29%27%20opacity%3D%27.07%27/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27120%27%20height%3D%27120%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-opacity%3D%27.07%27%3E%3Cpath%20d%3D%27M35%2035h50v50H35zM60%2025l35%2035-35%2035-35-35zM60%200v25M60%2095v25M0%2060h25M95%2060h25%27/%3E%3Ccircle%20cx%3D%2760%27%20cy%3D%2760%27%20r%3D%2713%27/%3E%3Ccircle%20cx%3D%270%27%20cy%3D%270%27%20r%3D%2724%27/%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%270%27%20r%3D%2724%27/%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27120%27%20r%3D%2724%27/%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%27120%27%20r%3D%2724%27/%3E%3C/svg%3E"),
+radial-gradient(ellipse 45% 55% at 50% 52%,#fff5dc52,#ffe6b01f 55%,transparent 100%),
+radial-gradient(ellipse 80% 45% at 50% -8%,#ffe9b833,transparent 70%),
+radial-gradient(ellipse at 50% 45%,transparent 38%,#12070a8c 100%)}
+html.pale #lux{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27180%27%20height%3D%27180%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.85%27%20numOctaves%3D%273%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20type%3D%27saturate%27%20values%3D%270%27/%3E%3C/filter%3E%3Crect%20width%3D%27180%27%20height%3D%27180%27%20filter%3D%27url%28%23n%29%27%20opacity%3D%27.07%27/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27120%27%20height%3D%27120%27%20fill%3D%27none%27%20stroke%3D%27%233a2410%27%20stroke-opacity%3D%27.07%27%3E%3Cpath%20d%3D%27M35%2035h50v50H35zM60%2025l35%2035-35%2035-35-35zM60%200v25M60%2095v25M0%2060h25M95%2060h25%27/%3E%3Ccircle%20cx%3D%2760%27%20cy%3D%2760%27%20r%3D%2713%27/%3E%3Ccircle%20cx%3D%270%27%20cy%3D%270%27%20r%3D%2724%27/%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%270%27%20r%3D%2724%27/%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27120%27%20r%3D%2724%27/%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%27120%27%20r%3D%2724%27/%3E%3C/svg%3E"),
+radial-gradient(ellipse 45% 55% at 50% 52%,#fffaf0a6,transparent 100%),
+radial-gradient(ellipse 80% 45% at 50% -8%,#fff6dc80,transparent 70%),
+radial-gradient(ellipse at 50% 45%,transparent 45%,#5a32104d 100%)}
+.aura{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.aura i{position:absolute;border-radius:50%;animation:drift 14s ease-in-out infinite alternate}
+.aura .mist{width:75vmax;height:42vmax;background:radial-gradient(closest-side,#ffd98a30,#ffe9bd14 55%,transparent)}
+.aura .bokeh{background:radial-gradient(closest-side,#ffe6a870,#f5c66a38 60%,transparent);filter:blur(3px)}
+.aura .spark{width:4px;height:4px;background:#ffe9ae;box-shadow:0 0 10px 3px #ffd36b80;animation-duration:6s}
+@keyframes drift{from{transform:translate(-3vw,3vh) scale(.92);opacity:.55}to{transform:translate(4vw,-5vh) scale(1.08);opacity:1}}
+#shop{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27180%27%20height%3D%27180%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.85%27%20numOctaves%3D%273%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20type%3D%27saturate%27%20values%3D%270%27/%3E%3C/filter%3E%3Crect%20width%3D%27180%27%20height%3D%27180%27%20filter%3D%27url%28%23n%29%27%20opacity%3D%27.07%27/%3E%3C/svg%3E"),radial-gradient(ellipse 70% 55% at 50% 40%,#fffdf8,transparent 75%),radial-gradient(ellipse at center,#f7f1ea 45%,#e6d3bb 100%)}
+#range{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27180%27%20height%3D%27180%27%3E%3Cfilter%20id%3D%27n%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%27.85%27%20numOctaves%3D%273%27%20stitchTiles%3D%27stitch%27/%3E%3CfeColorMatrix%20type%3D%27saturate%27%20values%3D%270%27/%3E%3C/filter%3E%3Crect%20width%3D%27180%27%20height%3D%27180%27%20filter%3D%27url%28%23n%29%27%20opacity%3D%27.07%27/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27120%27%20height%3D%27120%27%20fill%3D%27none%27%20stroke%3D%27%23d9b56a%27%20stroke-opacity%3D%27.07%27%3E%3Cpath%20d%3D%27M35%2035h50v50H35zM60%2025l35%2035-35%2035-35-35zM60%200v25M60%2095v25M0%2060h25M95%2060h25%27/%3E%3Ccircle%20cx%3D%2760%27%20cy%3D%2760%27%20r%3D%2713%27/%3E%3Ccircle%20cx%3D%270%27%20cy%3D%270%27%20r%3D%2724%27/%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%270%27%20r%3D%2724%27/%3E%3Ccircle%20cx%3D%270%27%20cy%3D%27120%27%20r%3D%2724%27/%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%27120%27%20r%3D%2724%27/%3E%3C/svg%3E"),radial-gradient(ellipse 65% 55% at 50% 42%,color-mix(in srgb,var(--c) 38%,transparent),transparent 100%),radial-gradient(ellipse at 50% 0,#d4af3724,transparent 55%),radial-gradient(ellipse at center,#23202a,#0e0d12 100%)}
 </style>
 </head>
 <body>
-<div id="bg"></div><div id="wipe"></div>
+<div id="bg"></div><div id="wipe"></div><div id="lux"></div>
 <canvas id="gl"></canvas><div id="inFront"></div>
 <nav><h3>Ashrafi Perfume</h3><div><a href="#inside">Our craft</a><a href="#shop">Collection</a><a href="#range">3-Pack</a><a class="cart" href="#shop">Cart (<span id="cart">0</span>)</a></div></nav>
 <section id="flavors" aria-label="Choose a scent">
@@ -85,6 +103,18 @@ nav a:not(.cart){display:none}
   <p>Proprietor: Sheikh Ameen Abdul Mannan<br>Haidarali Chowk, Aisha Nagar, Devi Road, Mantha, District Jalna, Maharashtra<br>Monday – Saturday, 10:00 AM – 8:00 PM</p>
   <p><a class="btn" href="https://wa.me/919170708919">WhatsApp +91 9170708919</a><a class="btn" href="tel:+919170708919">Call +91 9170708919</a><br><a class="btn" href="https://wa.me/918881961161">WhatsApp +91 8881961161</a><a class="btn" href="tel:+918881961161">Call +91 8881961161</a></p>
 </footer>
+<script>
+/* Golden mist, bokeh and shimmer for the hero and craft sections */
+(()=>{
+const bok=[[8,22,90],[18,68,46],[29,40,22],[72,18,54],[86,55,110],[64,76,30],[92,12,26],[45,84,62]];
+const html='<i class="mist" style="left:-20vmax;top:45%"></i><i class="mist" style="right:-22vmax;top:5%;animation-delay:-7s"></i>'
++bok.map(([x,y,s],k)=>`<i class="bokeh" style="left:${x}%;top:${y}%;width:${s}px;height:${s}px;animation-delay:-${k*1.7}s"></i>`).join('')
++bok.map(([x,y],k)=>`<i class="spark" style="left:${(x+37)%96}%;top:${(y+23)%92}%;animation-delay:-${k*.8}s"></i>`).join('');
+const make=()=>{const d=document.createElement('div');d.className='aura';d.setAttribute('aria-hidden','true');d.innerHTML=html;return d};
+document.querySelector('#flavors').prepend(make());
+document.querySelector('#dark').after(make());
+})();
+</script>
 <script type="module">
 const S=[
 ['Saffron Bliss','#d4af37','saffron','Saffron, rose, warm amber','✿'],
